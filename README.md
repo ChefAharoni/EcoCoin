@@ -1,3 +1,5 @@
+
+
 # EcoCoin 🌱💰
 
 Welcome to EcoCoin, a college-based independent research project that aims to revolutionize recycling through blockchain technology. 🌍♻️ Earn an environmentally friendly digital currency by participating in recycling programs and contribute to a sustainable future.
@@ -24,7 +26,7 @@ EcoCoin introduces a decentralized platform that incentivizes individuals to rec
 
 - The contract is initially deployed by the genesis municipality.
 - Genesis municipality assigns other municipalities, which inherit the same permissions.
-- Municipalities register machines and shops; recyclers do not require approval.
+- Municipalities register machines and approve shop registrations; recyclers do not require approval.
 
 ## Acknowledgments 🙌
 
